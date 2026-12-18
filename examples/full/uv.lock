@@ -1,5 +1,5 @@
 version = 1
-revision = 3
+revision = 5
 requires-python = ">=3.12"
 
 [[package]]
@@ -35,7 +35,7 @@ wheels = [
 ]
 
 [[package]]
-name = "django-adminx"
+name = "django-admin-boost"
 version = "0.1.0a1"
 source = { editable = "../../" }
 dependencies = [
@@ -58,36 +58,36 @@ provides-extras = ["jinja2"]
 
 [package.metadata.requires-dev]
 dev = [
-    { name = "beautifulsoup4", specifier = ">=4.14.3" },
-    { name = "django-stubs", specifier = "==6.0.1" },
-    { name = "jinja2", specifier = ">=3.1" },
-    { name = "mypy", specifier = "==1.19.1" },
-    { name = "pre-commit", specifier = "==4.5.1" },
-    { name = "pytest", specifier = "==9.0.2" },
+    { name = "beautifulsoup4", specifier = "==4.15.0" },
+    { name = "django-stubs", specifier = "==6.1.1" },
+    { name = "jinja2", specifier = "==3.1.6" },
+    { name = "mypy", specifier = "==2.3.1" },
+    { name = "pre-commit", specifier = "==4.6.2" },
+    { name = "pytest", specifier = "==9.1.1" },
     { name = "pytest-cov", specifier = "==7.1.0" },
-    { name = "pytest-django", specifier = "==4.12.0" },
+    { name = "pytest-django", specifier = "==4.14.0" },
     { name = "pytest-xdist", specifier = "==3.8.0" },
-    { name = "ruff", specifier = "==0.15.8" },
+    { name = "ruff", specifier = "==0.16.8" },
 ]
 docs = [
-    { name = "mike", specifier = "==2.1.4" },
+    { name = "mike", specifier = "==2.2.0" },
     { name = "mkdocs", specifier = "==1.6.1" },
-    { name = "mkdocs-material", specifier = "==9.7.6" },
+    { name = "mkdocs-material", specifier = "==9.7.7" },
 ]
 
 [[package]]
-name = "django-adminx-example-full"
+name = "django-admin-boost-example-full"
 version = "0.0.0"
 source = { editable = "." }
 dependencies = [
-    { name = "django-adminx", extra = ["jinja2"] },
+    { name = "django-admin-boost", extra = ["jinja2"] },
     { name = "django-import-export" },
     { name = "django-modeltranslation" },
 ]
 
 [package.metadata]
 requires-dist = [
-    { name = "django-adminx", extras = ["jinja2"], editable = "../../" },
+    { name = "django-admin-boost", extras = ["jinja2"], editable = "../../" },
     { name = "django-import-export", specifier = ">=4.0" },
     { name = "django-modeltranslation", specifier = ">=0.20.2" },
 ]
@@ -218,11 +218,11 @@ wheels = [
 
 [[package]]
 name = "tablib"
-version = "3.9.0"
+version = "3.10.0"
 source = { registry = "https://pypi.org/simple" }
-sdist = { url = "https://files.pythonhosted.org/packages/11/00/416d2ba54d7d58a7f7c61bf62dfeb48fd553cf49614daf83312f2d2c156e/tablib-3.9.0.tar.gz", hash = "sha256:1b6abd8edb0f35601e04c6161d79660fdcde4abb4a54f66cc9f9054bd55d5fe2", size = 125565, upload-time = "2025-10-15T18:21:56.263Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/96/b9/59d9c8b9c34642e7a718e8a1a7a91af3eb9b48f79bac794263702d41519c/tablib-3.10.0.tar.gz", hash = "sha256:781cfa9a42de8f33c52aff857fd0a04e483de4fd1c53eaaa9a6aeac62bad11de", size = 127128, upload-time = "2026-07-31T17:30:15.577Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/66/6b/32e51d847148b299088fc42d3d896845fd09c5247190133ea69dbe71ba51/tablib-3.9.0-py3-none-any.whl", hash = "sha256:eda17cd0d4dda614efc0e710227654c60ddbeb1ca92cdcfc5c3bd1fc5f5a6e4a", size = 49580, upload-time = "2025-10-15T18:21:44.185Z" },
+    { url = "https://files.pythonhosted.org/packages/fc/0f/3ae17545ff976687f679ed3a101df7017135ee04769e858a4ccea0cc3f3e/tablib-3.10.0-py3-none-any.whl", hash = "sha256:5721bf3a52d491f8f843628a3a3200db164f6ad9e92fb6eaa64dc3f945f30ad9", size = 50170, upload-time = "2026-07-31T17:30:04.925Z" },
 ]
 
 [[package]]
